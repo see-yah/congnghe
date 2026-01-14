@@ -1,0 +1,425 @@
+/* ===== LESSON CONTAINER ===== */
+.lesson-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 120px 40px 60px;
+    animation: fadeIn 0.5s ease;
+}
+
+/* ===== LESSON HEADER ===== */
+.lesson-header {
+    text-align: center;
+    margin-bottom: 50px;
+    animation: fadeInUp 0.6s ease;
+}
+
+.lesson-badge {
+    display: inline-block;
+    padding: 8px 20px;
+    background: var(--primary-gradient);
+    color: var(--text-white);
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: var(--radius-xl);
+    margin-bottom: 20px;
+}
+
+.lesson-badge.badge-advanced {
+    background: var(--accent-gradient);
+}
+
+.lesson-header h1 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: var(--text-primary);
+    margin-bottom: 15px;
+}
+
+.lesson-meta {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+/* ===== LESSON CONTENT ===== */
+.lesson-content {
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    padding: 50px;
+    box-shadow: var(--shadow-md);
+}
+
+.content-section {
+    margin-bottom: 50px;
+    animation: fadeInUp 0.6s ease;
+}
+
+.content-section:last-child {
+    margin-bottom: 0;
+}
+
+.content-section h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid;
+    border-image: var(--primary-gradient) 1;
+}
+
+.content-section p {
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+/* ===== HIGHLIGHT BOX ===== */
+.highlight-box {
+    display: flex;
+    gap: 20px;
+    padding: 25px;
+    background: linear-gradient(135deg, rgba(102, 126, 234, 0.1) 0%, rgba(118, 75, 162, 0.1) 100%);
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--primary-color);
+    margin: 30px 0;
+}
+
+.highlight-box.highlight-warning {
+    background: linear-gradient(135deg, rgba(237, 137, 54, 0.1) 0%, rgba(245, 87, 108, 0.1) 100%);
+    border-left-color: var(--warning-color);
+}
+
+.highlight-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.highlight-content strong {
+    display: block;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+    font-size: 1.1rem;
+}
+
+.highlight-content p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* ===== INFO CARDS ===== */
+.info-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.info-card {
+    padding: 25px;
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    text-align: center;
+    transition: all var(--transition-normal);
+    border: 2px solid transparent;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-md);
+}
+
+.info-card-icon {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.info-card h4 {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+/* ===== EXAMPLE BOX ===== */
+.example-box {
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+    margin: 30px 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.example-header {
+    padding: 15px 25px;
+    background: var(--primary-gradient);
+    color: var(--text-white);
+    font-weight: 600;
+}
+
+.example-content {
+    padding: 25px;
+}
+
+.example-content p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* ===== STEP LIST ===== */
+.step-list {
+    margin: 30px 0;
+}
+
+.step-item {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+    animation: slideInRight 0.5s ease;
+}
+
+.step-item:last-child {
+    margin-bottom: 0;
+}
+
+.step-number {
+    flex-shrink: 0;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-gradient);
+    color: var(--text-white);
+    font-size: 1.3rem;
+    font-weight: 700;
+    border-radius: var(--radius-full);
+    box-shadow: var(--shadow-md);
+}
+
+.step-content h4 {
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+}
+
+.step-content p {
+    margin: 0;
+    font-size: 1rem;
+}
+
+/* ===== SUMMARY BOX ===== */
+.summary-box {
+    padding: 30px;
+    background: linear-gradient(135deg, rgba(72, 187, 120, 0.1) 0%, rgba(56, 178, 172, 0.1) 100%);
+    border-radius: var(--radius-md);
+    border-left: 4px solid var(--success-color);
+    margin: 30px 0;
+}
+
+.summary-box h4 {
+    font-size: 1.2rem;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+}
+
+.summary-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.summary-box li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+    color: var(--text-secondary);
+}
+
+.summary-box li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--success-color);
+    font-weight: 700;
+}
+
+.summary-box li:last-child {
+    margin-bottom: 0;
+}
+
+/* ===== LESSON NAVIGATION ===== */
+.lesson-navigation {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.nav-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 30px;
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    transition: all var(--transition-normal);
+    border: 2px solid transparent;
+}
+
+.nav-btn:hover {
+    transform: translateY(-3px);
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-lg);
+}
+
+.nav-btn.btn-next {
+    background: var(--primary-gradient);
+    color: var(--text-white);
+}
+
+.nav-btn.btn-next:hover {
+    box-shadow: var(--shadow-lg), var(--shadow-glow);
+}
+
+.btn-icon {
+    font-size: 1.2rem;
+    transition: transform var(--transition-normal);
+}
+
+.nav-btn:hover .btn-icon {
+    transform: translateX(3px);
+}
+
+.nav-btn.btn-prev:hover .btn-icon {
+    transform: translateX(-3px);
+}
+
+/* ===== RESPONSIVE LESSON ===== */
+@media (max-width: 768px) {
+    .lesson-container {
+        padding: 100px 20px 40px;
+    }
+
+    .lesson-header h1 {
+        font-size: 2rem;
+    }
+
+    .lesson-content {
+        padding: 30px 20px;
+    }
+
+    .content-section h2 {
+        font-size: 1.3rem;
+    }
+
+    .highlight-box {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .lesson-navigation {
+        flex-direction: column;
+    }
+
+    .nav-btn {
+        justify-content: center;
+    }
+}
+
+/* ===== CONTENT SPLIT (Text + Image) ===== */
+.content-split {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin: 30px 0;
+    padding: 30px;
+    background: var(--bg-primary);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.content-split-text {
+    flex: 1;
+}
+
+.content-split-text h3 {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 15px;
+}
+
+.content-split-text p {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.content-split-text p + p {
+    margin-top: 15px;
+}
+
+.content-split-image {
+    flex: 0 0 300px;
+    max-width: 300px;
+}
+
+.content-split-image img {
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition-normal);
+}
+
+.content-split-image img:hover {
+    transform: scale(1.03);
+}
+
+/* Variant: Larger image */
+.content-split.split-large-image .content-split-image {
+    flex: 0 0 400px;
+    max-width: 400px;
+}
+
+/* Variant: Image on left, text on right */
+.content-split.split-reversed {
+    flex-direction: row-reverse;
+}
+
+/* Variant: With accent border */
+.content-split.split-accent {
+    border-left: 4px solid var(--primary-color);
+}
+
+/* ===== RESPONSIVE CONTENT SPLIT ===== */
+@media (max-width: 768px) {
+    .content-split {
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px 20px;
+    }
+
+    .content-split.split-reversed {
+        flex-direction: column;
+    }
+
+    .content-split-image,
+    .content-split.split-large-image .content-split-image {
+        flex: none;
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
